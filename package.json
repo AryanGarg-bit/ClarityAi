@@ -1,0 +1,23 @@
+{
+  "name": "clarityai-mvp",
+  "version": "1.0.0",
+  "description": "ClarityAI Adaptive Learning Copilot MVP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "ai",
+    "learning",
+    "code-explainer",
+    "mvp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "helmet": "^8.0.0"
+  }
+}

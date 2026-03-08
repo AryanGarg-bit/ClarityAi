@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClarityAI MVP</title>
+    <link rel="stylesheet" href="/styles.css?v=3" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>ClarityAI Adaptive Learning Copilot</h1>
+      <p class="subtitle">Paste code or an error message and get a clear explanation.</p>
+
+      <section class="card">
+        <h2>Onboarding</h2>
+        <label for="selfRatedSkill">Self-Rated Skill</label>
+        <select id="selfRatedSkill">
+          <option value="">Auto assess</option>
+          <option value="beginner">Beginner</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+
+        <label for="familiarity">Familiarity (1-10)</label>
+        <input id="familiarity" type="number" min="1" max="10" value="5" />
+
+        <label for="learningGoal">Learning Goal</label>
+        <input id="learningGoal" type="text" placeholder="e.g., Learn debugging fundamentals" />
+
+        <button id="onboardBtn" type="button">Save Onboarding</button>
+      </section>
+
+      <section class="card">
+        <h2>Progress</h2>
+        <p id="progressSummary">No progress yet.</p>
+        <div id="milestones" class="milestones"></div>
+      </section>
+
+      <section class="card">
+        <label for="contentType">Content Type</label>
+        <select id="contentType">
+          <option value="auto">Auto Detect</option>
+          <option value="code">Code</option>
+          <option value="error">Error</option>
+          <option value="documentation">Documentation</option>
+          <option value="config">Configuration</option>
+        </select>
+
+        <label for="contentInput">Code / Error Message</label>
+        <textarea
+          id="contentInput"
+          rows="12"
+          placeholder="Paste code or error details here..."
+        ></textarea>
+
+        <button id="analyzeBtn" type="button">Explain</button>
+        <p id="skillBadge" class="skill-badge">Skill Level: intermediate</p>
+
+        <div class="feedback-panel">
+          <p>Feedback:</p>
+          <div class="feedback-actions">
+            <button class="secondary" data-feedback="confused" type="button">I'm confused</button>
+            <button class="secondary" data-feedback="more_detail" type="button">More detail</button>
+            <button class="secondary" data-feedback="analogy" type="button">Analogy</button>
+            <button class="secondary" data-feedback="example" type="button">Example</button>
+            <button class="secondary" data-feedback="understood" type="button">Got it</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Conversation History</h2>
+        <div id="history" class="history"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
